@@ -60,6 +60,12 @@ void gic_enable(){
 }
 
 
+void gic_disable(){
+    /* Enable distribution of interrupts */
+    *(volatile int *) (XPAR_SCUGIC_0_DIST_BASEADDR + GIC_ICDDCR_OFFSET) = 0x0;
+}
+
+
 void gic_activate_irq(unsigned int id,
                       int          priority,
                       void       (*handler)(void *),

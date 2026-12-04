@@ -2,7 +2,7 @@
 
 /*%%EXTERN_REF_TO_TABLES%%*/
 
-const struct hype_partition_descriptor hype_partitions[] = {
+struct hype_partition_descriptor hype_partitions[] = {
 /*%%PARTITIONS_ENTRIES%%*/
 };
 

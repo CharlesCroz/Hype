@@ -59,16 +59,15 @@ struct elf_sheader {
     uint32_t sh_entsize;
 };
 
-struct partition
-{
+struct partition {
     uint32_t name_offset;
     uint32_t elf_offset;
     uint32_t elf_size;
 };
 
-struct partition_header{
-    char magic[8];
-    uint32_t n_entries;
+struct partition_header {
+    char             magic[8];
+    uint32_t         n_entries;
     struct partition entries[];
 };
 

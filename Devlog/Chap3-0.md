@@ -153,7 +153,7 @@ And then make C code that refers to these, from the template :
 
 /*%%EXTERN_REF_TO_TABLES%%*/
 
-const struct hype_partition_descriptor hype_partitions[] = {
+struct hype_partition_descriptor hype_partitions[] = {
 /*%%PARTITIONS_ENTRIES%%*/
 };
 
@@ -168,7 +168,7 @@ extern const char MMU_TTBL_term[];
 extern const char MMU_TTBL_blinky[];
 extern const char MMU_TTBL_pushy[];
 
-const struct hype_partition_descriptor hype_partitions[] = {
+struct hype_partition_descriptor hype_partitions[] = {
     {
         .name = "term",
         .mmu_table_loc = MMU_TTBL_term

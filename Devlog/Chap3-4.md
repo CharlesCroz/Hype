@@ -114,4 +114,7 @@ and the kernel loads them!
 So... Before going for MMU configuration (for which I think I'll have to relocate the kernel to high memory...), I'll go with a no MMU context switch between the three partitions.
 
 So, first, rework the linker scripts, to put the partitions at addresses 0x20_0000 + (partition_ID) * 0x10_0000.
- 
+
+That was the easy part. Mostly configuration stuff.
+
+![Parallel Elf Loading](./images/Chap_3_4_ParallelLoad.png)
